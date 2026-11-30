@@ -1,0 +1,1 @@
+npm install "@google/genai>=2.3.0"
